@@ -1,0 +1,326 @@
+{
+  "checks": [
+    {
+      "label": "CHIP_ID",
+      "page": 75,
+      "register": "CHIP_ID",
+      "address": "0x00",
+      "fields": [
+        {"name": "chip_id", "bit_position": "7...0", "reset": "0x24"}
+      ]
+    },
+    {
+      "label": "ERR_REG",
+      "page": 75,
+      "register": "ERR_REG",
+      "address": "0x02",
+      "fields": [
+        {"name": "fatal_err", "bit_position": "0", "reset": "0x0"},
+        {"name": "internal_err", "bit_position": "4...1", "reset": "0x0"},
+        {"name": "fifo_err", "bit_position": "6", "reset": "0x0"},
+        {"name": "aux_err", "bit_position": "7", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "STATUS",
+      "page": 75,
+      "register": "STATUS",
+      "address": "0x03",
+      "fields": [
+        {"name": "aux_busy", "bit_position": "2", "reset": "0x0"},
+        {"name": "cmd_rdy", "bit_position": "4", "reset": "0x1"},
+        {"name": "drdy_aux", "bit_position": "5", "reset": "0x0"},
+        {"name": "drdy_gyr", "bit_position": "6", "reset": "0x0"},
+        {"name": "drdy_acc", "bit_position": "7", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_0",
+      "page": 76,
+      "register": "DATA_0",
+      "address": "0x04",
+      "fields": [
+        {"name": "aux_x_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_1",
+      "page": 76,
+      "register": "DATA_1",
+      "address": "0x05",
+      "fields": [
+        {"name": "aux_x_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_2",
+      "page": 76,
+      "register": "DATA_2",
+      "address": "0x06",
+      "fields": [
+        {"name": "aux_y_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_3",
+      "page": 76,
+      "register": "DATA_3",
+      "address": "0x07",
+      "fields": [
+        {"name": "aux_y_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_4",
+      "page": 77,
+      "register": "DATA_4",
+      "address": "0x08",
+      "fields": [
+        {"name": "aux_z_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_5",
+      "page": 77,
+      "register": "DATA_5",
+      "address": "0x09",
+      "fields": [
+        {"name": "aux_z_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_6",
+      "page": 77,
+      "register": "DATA_6",
+      "address": "0x0A",
+      "fields": [
+        {"name": "aux_r_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_7",
+      "page": 77,
+      "register": "DATA_7",
+      "address": "0x0B",
+      "fields": [
+        {"name": "aux_r_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_8",
+      "page": 78,
+      "register": "DATA_8",
+      "address": "0x0C",
+      "fields": [
+        {"name": "acc_x_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_9",
+      "page": 78,
+      "register": "DATA_9",
+      "address": "0x0D",
+      "fields": [
+        {"name": "acc_x_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_10",
+      "page": 78,
+      "register": "DATA_10",
+      "address": "0x0E",
+      "fields": [
+        {"name": "acc_y_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_11",
+      "page": 78,
+      "register": "DATA_11",
+      "address": "0x0F",
+      "fields": [
+        {"name": "acc_y_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_12",
+      "page": 79,
+      "register": "DATA_12",
+      "address": "0x10",
+      "fields": [
+        {"name": "acc_z_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_13",
+      "page": 79,
+      "register": "DATA_13",
+      "address": "0x11",
+      "fields": [
+        {"name": "acc_z_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_14",
+      "page": 79,
+      "register": "DATA_14",
+      "address": "0x12",
+      "fields": [
+        {"name": "gyr_x_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_15",
+      "page": 79,
+      "register": "DATA_15",
+      "address": "0x13",
+      "fields": [
+        {"name": "gyr_x_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_16",
+      "page": 80,
+      "register": "DATA_16",
+      "address": "0x14",
+      "fields": [
+        {"name": "gyr_y_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_17",
+      "page": 80,
+      "register": "DATA_17",
+      "address": "0x15",
+      "fields": [
+        {"name": "gyr_y_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_18",
+      "page": 80,
+      "register": "DATA_18",
+      "address": "0x16",
+      "fields": [
+        {"name": "gyr_z_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "DATA_19",
+      "page": 80,
+      "register": "DATA_19",
+      "address": "0x17",
+      "fields": [
+        {"name": "gyr_z_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "SENSORTIME_0",
+      "page": 81,
+      "register": "SENSORTIME_0",
+      "address": "0x18",
+      "fields": [
+        {"name": "sensor_time_7_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "SENSORTIME_1",
+      "page": 81,
+      "register": "SENSORTIME_1",
+      "address": "0x19",
+      "fields": [
+        {"name": "sensor_time_15_8", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "SENSORTIME_2",
+      "page": 81,
+      "register": "SENSORTIME_2",
+      "address": "0x1A",
+      "fields": [
+        {"name": "sensor_time_23_16", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "EVENT",
+      "page": 82,
+      "register": "EVENT",
+      "address": "0x1B",
+      "fields": [
+        {"name": "por_detected", "bit_position": "0", "reset": "0x1"},
+        {"name": "error_code", "bit_position": "4...2", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "INT_STATUS_0",
+      "page": 82,
+      "register": "INT_STATUS_0",
+      "address": "0x1C",
+      "fields": [
+        {"name": "sig_motion_out", "bit_position": "0", "reset": "0x0"},
+        {"name": "step_counter_out", "bit_position": "1", "reset": "0x0"},
+        {"name": "activity_out", "bit_position": "2", "reset": "0x0"},
+        {"name": "wrist_wear_wakeup_out", "bit_position": "3", "reset": "0x0"},
+        {"name": "wrist_gesture_out", "bit_position": "4", "reset": "0x0"},
+        {"name": "no_motion_out", "bit_position": "5", "reset": "0x0"},
+        {"name": "any_motion_out", "bit_position": "6", "reset": "0x0"},
+        {"name": "reserved", "bit_position": "7", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "INT_STATUS_1",
+      "page": 83,
+      "register": "INT_STATUS_1",
+      "address": "0x1D",
+      "fields": [
+        {"name": "ffull_int", "bit_position": "0", "reset": "0x0"},
+        {"name": "fwm_int", "bit_position": "1", "reset": "0x0"},
+        {"name": "err_int", "bit_position": "2", "reset": "0x0"},
+        {"name": "aux_drdy_int", "bit_position": "5", "reset": "0x0"},
+        {"name": "gyr_drdy_int", "bit_position": "6", "reset": "0x0"},
+        {"name": "acc_drdy_int", "bit_position": "7", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "SC_OUT_0",
+      "page": 83,
+      "register": "SC_OUT_0",
+      "address": "0x1E",
+      "fields": [
+        {"name": "byte_0", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "SC_OUT_1",
+      "page": 83,
+      "register": "SC_OUT_1",
+      "address": "0x1F",
+      "fields": [
+        {"name": "byte_1", "bit_position": "7...0", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "WR_GEST_ACT",
+      "page": 84,
+      "register": "WR_GEST_ACT",
+      "address": "0x20",
+      "fields": [
+        {"name": "wr_gest_out", "bit_position": "2...0", "reset": "0x0"},
+        {"name": "act_out", "bit_position": "4...3", "reset": "0x0"}
+      ]
+    },
+    {
+      "label": "INTERNAL_STATUS",
+      "page": 85,
+      "register": "INTERNAL_STATUS",
+      "address": "0x21",
+      "fields": [
+        {"name": "message", "bit_position": "3...0", "reset": "0x0"},
+        {"name": "Reserved", "bit_position": "4", "reset": "0x0"},
+        {"name": "axes_remap_error", "bit_position": "5", "reset": "0x0"},
+        {"name": "odr_50hz_error", "bit_position": "6", "reset": "0x0"},
+        {"name": "Reserved", "bit_position": "7", "reset": "0x0"}
+      ]
+    }
+  ]
+}

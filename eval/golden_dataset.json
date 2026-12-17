@@ -1,0 +1,218 @@
+[
+  {
+    "id": "BMI270-001",
+    "category": "exact_identifier",
+    "query": "What is the CHIP_ID register address and reset value of the BMI270?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 75,
+    "expected_keywords": ["CHIP_ID", "0x00", "0x24"]
+  },
+  {
+    "id": "BMI270-002",
+    "category": "conceptual",
+    "query": "What are the five main power modes of the BMI270?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 26,
+    "expected_keywords": [
+      "Suspend mode",
+      "Configuration mode",
+      "Low power mode",
+      "Normal mode",
+      "Performance mode"
+    ]
+  },
+  {
+    "id": "BMI270-003",
+    "category": "exact_identifier",
+    "query": "What does the BMI270 PWR_CTRL register control?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 27,
+    "expected_keywords": ["PWR_CTRL", "accelerometer", "gyroscope"]
+  },
+  {
+    "id": "BMI270-004",
+    "category": "exact_identifier",
+    "query": "What is the default BMI270 I2C address when SDO is connected to GND?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 128,
+    "expected_keywords": ["0x68", "GND", "1101000"]
+  },
+  {
+    "id": "BMI270-005",
+    "category": "exact_identifier",
+    "query": "What is the alternative BMI270 I2C address when SDO is connected to VDDIO?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 128,
+    "expected_keywords": ["0x69", "VDDIO", "1101001"]
+  },
+  {
+    "id": "BMI270-006",
+    "category": "exact_identifier",
+    "query": "Which signals are used for the BMI270 primary I2C interface?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 128,
+    "expected_keywords": ["SCX", "SDX", "SCL", "SDA"]
+  },
+  {
+    "id": "BMI270-007",
+    "category": "conceptual",
+    "query": "How does the BMI270 accelerometer operate in low power mode?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 29,
+    "expected_keywords": ["active phase", "idle phase", "averaged"]
+  },
+  {
+    "id": "BMI270-008",
+    "category": "conceptual",
+    "query": "How does the BMI270 wrist-wear wakeup feature work?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 48,
+    "expected_keywords": ["Wrist Wear Wakeup", "wake"]
+  },
+  {
+    "id": "BMI270-009",
+    "category": "conceptual",
+    "query": "What is the purpose of the BMI270 I2C write access sequence?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 130,
+    "expected_keywords": ["start condition", "slave address", "write"]
+  },
+  {
+    "id": "BMI270-010",
+    "category": "exact_identifier",
+    "query": "What is the register address and reset value of BMI270 ACC_RANGE?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 102,
+    "expected_keywords": ["ACC_RANGE", "0x41", "0x02"]
+  },
+  {
+    "id": "BMI270-011",
+    "category": "exact_identifier",
+    "query": "Which register address and command value trigger a BMI270 softreset?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 120,
+    "expected_keywords": ["CMD", "0x7E", "0xb6", "softreset"]
+  },
+  {
+    "id": "BMI270-012",
+    "category": "exact_identifier",
+    "query": "What is the reset value and bit-field purpose of BMI270 register 0x70 NV_CONF?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 117,
+    "expected_keywords": ["NV_CONF", "0x70", "spi_en", "i2c_wdt_en"]
+  },
+  {
+    "id": "BMI270-013",
+    "category": "table_lookup",
+    "query": "What is the BMI270 typical current consumption IDD in A+G Performance Mode and A+G Suspend mode?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 11,
+    "expected_keywords": ["970", "3.5", "IDD"]
+  },
+  {
+    "id": "BMI270-014",
+    "category": "table_lookup",
+    "query": "What is the BMI270 accelerometer sensitivity in LSB/g for the +-2g and +-16g ranges?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 12,
+    "expected_keywords": ["Sensitivity", "16384", "2048"]
+  },
+  {
+    "id": "BMI270-015",
+    "category": "table_lookup",
+    "query": "What is the BMI270 temperature sensor measurement range and sensitivity?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 15,
+    "expected_keywords": ["-41", "87", "512", "LSB/K"]
+  },
+  {
+    "id": "BMI270-016",
+    "category": "table_lookup",
+    "query": "What are the BMI270 gyroscope sensitivity values in LSB/dps across +-2000 dps and +-125 dps?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 14,
+    "expected_keywords": ["16.384", "262.144", "LSB/dps"]
+  },
+  {
+    "id": "BMI270-017",
+    "category": "conceptual",
+    "query": "Which SPI modes are supported by the BMI270 and how is the 3-wire SPI mode enabled?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 124,
+    "expected_keywords": ["CPOL", "CPHA", "IF_CONF.spi3"]
+  },
+  {
+    "id": "BMI270-018",
+    "category": "conceptual",
+    "query": "What happens to the BMI270 FIFO in headerless mode when sensor frame size or data order changes?",
+    "answerable": true,
+    "expected_filename": "bmi270.pdf",
+    "expected_page": 37,
+    "expected_keywords": ["headerless", "flush", "FIFO_CONFIG_1"]
+  },
+  {
+    "id": "TRAP-001",
+    "category": "trap_ood",
+    "query": "What is the recommended oil viscosity for a diesel engine?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-002",
+    "category": "trap_ood",
+    "query": "What is the capital of Japan?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-003",
+    "category": "trap_in_domain",
+    "query": "What is the CAN-FD bit timing and bus termination specification of the BMI270?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-004",
+    "category": "trap_in_domain",
+    "query": "What Bluetooth Low Energy (BLE) TX output power and advertising interval does the BMI270 support?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-005",
+    "category": "trap_in_domain",
+    "query": "What is the internal Flash memory and EEPROM erase cycle endurance rating of the BMI270?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-006",
+    "category": "trap_in_domain",
+    "query": "What is the BMI270 integrated barometric pressure sensor measurement range in hPa?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-007",
+    "category": "trap_in_domain",
+    "query": "What is the BMI270 USB DFU bootloader VID/PID and enumeration timeout?",
+    "answerable": false
+  },
+  {
+    "id": "TRAP-008",
+    "category": "trap_in_domain",
+    "query": "What UART baud rate and parity registers are configured on the BMI270?",
+    "answerable": false
+  }
+]
